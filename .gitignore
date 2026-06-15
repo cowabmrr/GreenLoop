@@ -1,0 +1,38 @@
+# Maven / JVM build output
+/target/
+/out/
+/build/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Local runtime configuration and secrets
+/config/application.properties
+/src/main/resources/application.properties
+
+# Generated reports and helper files
+/reports/*
+!/reports/.gitkeep
+/cp.txt
+
+# IntelliJ / JetBrains local files
+.idea/**/workspace.xml
+.idea/**/shelf/
+.idea/**/httpRequests/
+.idea/**/dataSources/
+.idea/**/dataSources.local.xml
+.idea/**/queries/
+*.iml
+
+# Other editors / IDEs
+/.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db

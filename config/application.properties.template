@@ -1,0 +1,30 @@
+# Copy this file to config/application.properties and update the values.
+
+# Option 1: Paste an ADO-style SQL Server connection string here and leave the other DB fields blank.
+# Example:
+# DB_SQLSERVER_CONNECTION_STRING=Data Source=.;Initial Catalog=JsDb;User ID=DB;Password=123;Trust Server Certificate=True
+DB_SQLSERVER_CONNECTION_STRING=
+
+# Option 2: Provide a JDBC URL directly.
+# Example:
+# DB_JDBC_URL=jdbc:sqlserver://localhost;databaseName=JsDb;encrypt=false;trustServerCertificate=true
+DB_JDBC_URL=
+
+# Option 3: Provide server/database/user/password values separately.
+DB_SERVER=.
+DB_DATABASE=JsDb
+DB_USER=DB
+DB_PASSWORD=123
+DB_INTEGRATED_SECURITY=false
+DB_ENCRYPT=false
+DB_TRUST_SERVER_CERTIFICATE=true
+
+APP_TITLE=PackFlow Operations
+DEFAULT_TAX_RATE=10.0
+
+smtp.host=smtp.gmail.com
+smtp.port=587
+smtp.username=sulakshana.asus1@gmail.com
+smtp.password=PASTE_APP_PASSWORD_HERE
+smtp.from=sulakshana.asus1@gmail.com
+smtp.tls=true

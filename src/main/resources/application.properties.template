@@ -1,0 +1,8 @@
+# Copy the values you need from this file into config/application.properties.
+
+smtp.host=smtp.gmail.com
+smtp.port=587
+smtp.username=sulakshana.asus1@gmail.com
+smtp.password=PASTE_APP_PASSWORD_HERE
+smtp.from=sulakshana.asus1@gmail.com
+smtp.tls=true
